@@ -1,0 +1,45 @@
+# Local secrets. Never commit the real .env file.
+.env
+backend/.env
+backend/.env.*
+!.env.example
+!backend/.env.example
+
+# Python
+backend/venv/
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local data and user documents
+backend/documents/
+backend/chroma_db/
+backend/documents_registry.db
+backend/*.db
+*.db-wal
+*.db-shm
+
+# Generated test output
+backend/sample_documents/e2e_report.json
+
+# Local backups and old data copies
+backups/
+backend/chroma_db_backup_*/
+backend/documents_registry_backup_*
+backend/*_backup_*.db
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Logs, coverage and OS files
+*.log
+.coverage
+.DS_Store
+Thumbs.db
+.idea/
