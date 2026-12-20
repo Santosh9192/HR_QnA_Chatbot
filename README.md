@@ -14,16 +14,39 @@ The voice in the video is computer text-to-speech. The video is at the project r
 
 ## Screens
 
-The app has these screens:
+The app has these screens.
 
-1. **Sign in** - email and password login for employees and admins.
-2. **Employee registration** - new employees create an account; an admin must approve it.
-3. **Employee dashboard** - document, page and chunk counts, plus quick links.
-4. **AI chat** - ask a question and get an answer with the source document and page.
-5. **My documents** - the HR documents the signed-in employee can access.
-6. **Admin dashboard** - approvals, employees, documents and chunk counts.
-7. **Admin - Employees** - approve, deactivate and reset passwords for staff accounts.
-8. **Admin - Documents** - upload PDFs, then reindex or delete them.
+**1. Sign in** - email and password login for employees and admins.
+
+<img src="Screenshots/Screenshot%20(31).png" alt="Sign in screen" width="720">
+
+**2. Employee registration** - new employees create an account. An admin must approve it.
+
+<img src="Screenshots/Screenshot%20(32).png" alt="Employee registration screen" width="720">
+
+**3. Employee dashboard** - document, page and chunk counts, plus quick links.
+
+<img src="Screenshots/Screenshot%20(25).png" alt="Employee dashboard screen" width="720">
+
+**4. AI chat** - ask a question and get an answer with the source document and page.
+
+<img src="Screenshots/Screenshot%20(26).png" alt="AI chat screen" width="720">
+
+**5. My documents** - the HR documents the signed-in employee can access.
+
+<img src="Screenshots/Screenshot%20(27).png" alt="My documents screen" width="720">
+
+**6. Admin dashboard** - approvals, employees, documents and chunk counts.
+
+<img src="Screenshots/Screenshot%20(28).png" alt="Admin dashboard screen" width="720">
+
+**7. Admin - Employees** - approve, deactivate and reset passwords for staff accounts.
+
+<img src="Screenshots/Screenshot%20(29).png" alt="Admin Employees screen" width="720">
+
+**8. Admin - Documents** - upload PDFs, then reindex or delete them.
+
+<img src="Screenshots/Screenshot%20(30).png" alt="Admin Documents screen" width="720">
 
 ## Key Features
 
