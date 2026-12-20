@@ -536,4 +536,6 @@ There is no `CONTRIBUTING.md` or `CODE_OF_CONDUCT.md` yet. Add them when the pro
 
 ## Contact Info
 
+- GitHub: [https://github.com/Santosh9192](https://github.com/Santosh9192)
+- LinkedIn: [https://www.linkedin.com/in/santosh-babar-839767407](https://www.linkedin.com/in/santosh-babar-839767407)
 
