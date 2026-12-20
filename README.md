@@ -8,6 +8,8 @@ Watch the full demo (4 min 18 s, 1280×720, with voice narration):
 
 **[Play Demo_HR_Policy_Chatbot.mp4](Demo_HR_Policy_Chatbot.mp4)**
 
+Or watch the demo on Google Drive: [Demo video on Google Drive](https://drive.google.com/file/d/1THYRK6lT1NZVZrA8VzcfIu8gVkjydgAx/view?usp=drive_link)
+
 The video shows: admin sign in, dashboard, pending approvals, employees, document upload and delete, AI chat with sources, the "not found" fallback answer, employee sign in, employee dashboard, My Documents and settings.
 
 The voice in the video is computer text-to-speech. The video is at the project root, next to this README.
