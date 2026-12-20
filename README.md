@@ -530,12 +530,10 @@ If you host the backend later:
 - Work on a short branch, not directly on `main`.
 - Keep changes small and focused. Update tests when logic changes.
 - Do not commit `.env` files, keys, uploaded PDFs, `backend/documents/`, `backend/chroma_db/`, `backend/documents_registry.db` or `e2e_report.json`. The `.gitignore` covers most of these.
-- Do not commit `credentials.txt`.
 - Report bugs with clear steps to reproduce.
 
 There is no `CONTRIBUTING.md` or `CODE_OF_CONDUCT.md` yet. Add them when the project team grows.
 
-## License and Maintainers
+## Contact Info
 
-- No `LICENSE` file exists yet. Add one before sharing or publishing the code.
-- No `SECURITY.md` exists yet. Report security issues directly to the project maintainer, not in a public issue.
+
